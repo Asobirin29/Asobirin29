@@ -120,7 +120,7 @@
 ## Daily Developer Joke
 
 <!-- AUTO:JOKE:START -->
-> I'd tell you a joke about NAT but I would have to translate.
+> If Bill Gates had a dime for every time Windows crashed ... Oh wait, he does.
 <!-- AUTO:JOKE:END -->
 
 ---
