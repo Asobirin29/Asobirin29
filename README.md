@@ -120,7 +120,11 @@ _No recent public activity was found._
 ## Daily Developer Joke
 
 <!-- AUTO:JOKE:START -->
-> Your momma is so fat, you need to switch to NTFS to store a picture of her.
+> How do you tell HTML from HTML5?
+- Try it out in Internet Explorer
+- Did it work?
+- No?
+- It's HTML5.
 <!-- AUTO:JOKE:END -->
 
 ---
