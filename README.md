@@ -120,7 +120,12 @@ _No recent public activity was found._
 ## Daily Developer Joke
 
 <!-- AUTO:JOKE:START -->
-> "We messed up the keming again guys."
+> "Knock, knock."
+"Who's there?"
+
+[very long pause]
+
+"Java."
 <!-- AUTO:JOKE:END -->
 
 ---
