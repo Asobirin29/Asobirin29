@@ -120,7 +120,9 @@ _No recent public activity was found._
 ## Daily Developer Joke
 
 <!-- AUTO:JOKE:START -->
-> Algorithm: A word used by programmers when they don't want to explain how their code works.
+> "Can I tell you a TCP joke?"
+"Please tell me a TCP joke."
+"OK, I'll tell you a TCP joke."
 <!-- AUTO:JOKE:END -->
 
 ---
