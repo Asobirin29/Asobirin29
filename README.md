@@ -120,11 +120,7 @@ _No recent public activity was found._
 ## Daily Developer Joke
 
 <!-- AUTO:JOKE:START -->
-> Knock knock.
-Who's there?
-Recursion.
-Recursion who?
-Knock knock.
+> Java is like Alzheimer's, it starts off slow, but eventually, your memory is gone.
 <!-- AUTO:JOKE:END -->
 
 ---
