@@ -120,7 +120,7 @@ _No recent public activity was found._
 ## Daily Developer Joke
 
 <!-- AUTO:JOKE:START -->
-> Java is like Alzheimer's, it starts off slow, but eventually, your memory is gone.
+> If Bill Gates had a dime for every time Windows crashed ... Oh wait, he does.
 <!-- AUTO:JOKE:END -->
 
 ---
