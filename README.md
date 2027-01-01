@@ -122,7 +122,7 @@
 ## Daily Developer Joke
 
 <!-- AUTO:JOKE:START -->
-> There are only 10 kinds of people in this world: those who know binary and those who don't.
+> The glass is neither half-full nor half-empty, the glass is twice as big as it needs to be.
 <!-- AUTO:JOKE:END -->
 
 ---
