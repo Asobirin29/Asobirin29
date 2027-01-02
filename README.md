@@ -122,7 +122,7 @@
 ## Daily Developer Joke
 
 <!-- AUTO:JOKE:START -->
-> The glass is neither half-full nor half-empty, the glass is twice as big as it needs to be.
+> // This line doesn't actually do anything, but the code stops working when I delete it.
 <!-- AUTO:JOKE:END -->
 
 ---
